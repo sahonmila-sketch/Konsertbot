@@ -1,0 +1,7 @@
+Aiogram==3.13.1
+Asyncpg==0.29.0
+Supabase==2.5.1
+Pillow==10.4.0
+Pyzbar==0.1.9
+Qrcode[pil]==7.4.2
+Python-dotenv==1.0.1
